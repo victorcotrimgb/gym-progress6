@@ -1,0 +1,10 @@
+GYM PROGRESS PRO - PWA COMPLETO V3
+
+Mudanças:
+- Cardio aparece como Ca no calendário
+- Cardio, descanso, falha e treino com cores mais distintas
+- Visual geral mais moderno
+- Mantém edição de treinos/letras, busca no histórico e descanso padrão 1:00
+
+Suba os arquivos soltos:
+index.html, manifest.json, service-worker.js, icon-192.png, icon-512.png
